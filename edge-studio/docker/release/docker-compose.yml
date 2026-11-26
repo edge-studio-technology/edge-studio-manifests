@@ -53,7 +53,7 @@ services:
       - integritas
 
   backend:
-    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:d5cb18571f122b92759b5278c4080fcf6d2f6c374ebf2abba071a013ddb48436
+    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:8be7110b054afeee57933af8f5324a78329c85b4e4e9a70acca0644eea1f9228
     environment:
       PORT: 3000
       HOST_FILES_ROOT: /host-files
@@ -76,6 +76,7 @@ services:
       ENABLE_CAMERA: "false"
       ENABLE_GPIO: "false"
       ENABLE_SENSORS: "false"
+      ENABLE_DISPLAYS: "false"
       HOST_AGENT_URL: ${HOST_AGENT_URL:-http://host.docker.internal:38182}
       HOST_AGENT_TOKEN: ${HOST_AGENT_TOKEN:-}
       HOST_CAPABILITY_DEBUG: ${HOST_CAPABILITY_DEBUG:-false}
@@ -115,7 +116,7 @@ services:
       - integritas
 
   frontend:
-    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:98b27073f7e0e8504efd8178b45fb338516920b45292c44f6c62e8d892113606
+    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:4cbb6717fdbbca0a2a14800714b451ed49503b6b2d9e31991b4f366eef9e863f
     environment:
       UPLOAD_MAX_FILE_BYTES: ${UPLOAD_MAX_FILE_BYTES:-104857600}
       UPLOAD_MAX_FIELDS: ${UPLOAD_MAX_FIELDS:-8}
