@@ -1,11 +1,11 @@
 {
-  "frontend": "ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:98b27073f7e0e8504efd8178b45fb338516920b45292c44f6c62e8d892113606",
-  "backend": "ghcr.io/edge-studio-technology/edge-studio-backend@sha256:d5cb18571f122b92759b5278c4080fcf6d2f6c374ebf2abba071a013ddb48436",
+  "frontend": "ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:4cbb6717fdbbca0a2a14800714b451ed49503b6b2d9e31991b4f366eef9e863f",
+  "backend": "ghcr.io/edge-studio-technology/edge-studio-backend@sha256:8be7110b054afeee57933af8f5324a78329c85b4e4e9a70acca0644eea1f9228",
   "updateAgent": "ghcr.io/edge-studio-technology/edge-studio-update-agent@sha256:bc8efd9ea26075dbcb61c031352a9b7020b12bc3e9dff5854cab29598f0c703b",
   "hostRuntime": {
     "url": "https://edgestudio.technology/manifest/release/edge-studio-runtime.tar.gz",
-    "sha256": "94e1a2d96b3927efa72a482a217e5e92b8b439a006a1be246bffc9bea073ac18"
+    "sha256": "10d3ff23b75574d46330b28aef2855f14bc57be13085407ce469b005ced5d82c"
   },
-  "version": "v0.45.1",
-  "createdAt": "2026-11-19T17:46:33.237Z"
+  "version": "v0.46.0",
+  "createdAt": "2026-11-26T10:36:46.092Z"
 }
