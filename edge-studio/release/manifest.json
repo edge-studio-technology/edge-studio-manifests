@@ -4,8 +4,8 @@
   "updateAgent": "ghcr.io/edge-studio-technology/edge-studio-update-agent@sha256:bc8efd9ea26075dbcb61c031352a9b7020b12bc3e9dff5854cab29598f0c703b",
   "hostRuntime": {
     "url": "https://edgestudio.technology/manifest/release/edge-studio-runtime.tar.gz",
-    "sha256": "c7259430628ed0d9a466ab97961d499d4377cd470cc548c64dfd418252ff2471"
+    "sha256": "07bf8b5a9b182d03b973460634fcb89823b05233b71d695191bd28f9c0f6748e"
   },
-  "version": "v0.47.0",
-  "createdAt": "2026-12-15T08:42:33.226Z"
+  "version": "v0.47.1",
+  "createdAt": "2026-12-15T09:13:20.960Z"
 }
