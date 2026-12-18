@@ -53,7 +53,7 @@ services:
       - integritas
 
   backend:
-    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:61ea6128edff4f7c0c28908fe3e70a7e94803416ac7d8dc70813c7b232a3a67f
+    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:ef8e5d34ec7e776acfe966822cd48898c1c07ba0ad1b1f9dfc6bfb8e46666b3e
     environment:
       PORT: 3000
       HOST_FILES_ROOT: /host-files
@@ -120,7 +120,7 @@ services:
       - integritas
 
   frontend:
-    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:760ed7876425238738eb9bc6a49684e9788bb001b51c1c8f1119571a049cf21c
+    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:e71c583844ea347ee99c8e0cba94bcc752a836490f37e045765bb83ae188a3e0
     environment:
       UPLOAD_MAX_FILE_BYTES: ${UPLOAD_MAX_FILE_BYTES:-104857600}
       UPLOAD_MAX_FIELDS: ${UPLOAD_MAX_FIELDS:-8}
@@ -139,7 +139,7 @@ services:
       - integritas
 
   update-agent:
-    image: ghcr.io/edge-studio-technology/edge-studio-update-agent@sha256:bc8efd9ea26075dbcb61c031352a9b7020b12bc3e9dff5854cab29598f0c703b
+    image: ghcr.io/edge-studio-technology/edge-studio-update-agent@sha256:13c99032273bf2db71b95d073ecb97fbbdde58a14de3ecd794641ab526b73fd6
     environment:
       PORT: 8081
       DOCKER_SOCKET_PATH: /var/run/docker.sock
@@ -207,7 +207,7 @@ services:
       minima_p2pnodes: "https://spartacusrex.com/minimapeers.txt"
       minima_rescuenode: "megammr.minima.global:9001"
     ports:
-      - "${MINIMA_P2P_PORT:-9003}:9003"
+      - "${MINIMA_P2P_PORT:-9001}:9001"
       - "${MINIMA_RPC_BIND:-127.0.0.1}:${MINIMA_RPC_PORT:-9005}:9005"
     volumes:
       - ${MINIMA_DATA_DIR:-./minima}:/home/minima/data
