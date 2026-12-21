@@ -53,7 +53,7 @@ services:
       - integritas
 
   backend:
-    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:ef8e5d34ec7e776acfe966822cd48898c1c07ba0ad1b1f9dfc6bfb8e46666b3e
+    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:7e51da3ef23cf2752babbb4df69375287ebecb63120e86f43d4ad180c3283670
     environment:
       PORT: 3000
       HOST_FILES_ROOT: /host-files
@@ -120,7 +120,7 @@ services:
       - integritas
 
   frontend:
-    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:e71c583844ea347ee99c8e0cba94bcc752a836490f37e045765bb83ae188a3e0
+    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:b08ceffa02d077b3a07fdb15fecbe74d09897683427349dd0fee7a92c9340277
     environment:
       UPLOAD_MAX_FILE_BYTES: ${UPLOAD_MAX_FILE_BYTES:-104857600}
       UPLOAD_MAX_FIELDS: ${UPLOAD_MAX_FIELDS:-8}
