@@ -53,7 +53,7 @@ services:
       - integritas
 
   backend:
-    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:f8b7d1484cad4cca9f74f2b82ef32206faf96365c95d0ed11e3571d0ec88baff
+    image: ghcr.io/edge-studio-technology/edge-studio-backend@sha256:4a59c12d6461c38d759dfc069583c61ddd701edf0fef1b1bdb9caef3922af15d
     environment:
       PORT: 3000
       HOST_FILES_ROOT: /host-files
@@ -120,7 +120,7 @@ services:
       - integritas
 
   frontend:
-    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:3a3924971b494f3a185fb434504bb5d428e8c2c3bbab57a2b9fa8c5ba2c12efb
+    image: ghcr.io/edge-studio-technology/edge-studio-frontend@sha256:fa9825983da08785476178f73cf47c42a47384800386bd58c432818429c8f009
     environment:
       UPLOAD_MAX_FILE_BYTES: ${UPLOAD_MAX_FILE_BYTES:-104857600}
       UPLOAD_MAX_FIELDS: ${UPLOAD_MAX_FIELDS:-8}
@@ -202,6 +202,8 @@ services:
     stop_grace_period: 60s
     environment:
       # minima_mdsenable: "false"
+      # Without it, Minima's console reader spins on the empty stdin and keeps a CPU core busy (ADR 0054).
+      minima_daemon: "true"
       minima_rpcenable: "true"
       minima_rpccrlf: "true"
       minima_p2pnodes: "https://spartacusrex.com/minimapeers.txt"
